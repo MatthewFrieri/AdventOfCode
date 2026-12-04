@@ -10,7 +10,7 @@ public:
     virtual long long answer() = 0;
 
 protected:
-    std::vector<std::string> read_data(std::string filename)
+    std::vector<std::string> read_data(std::string filename = "data.txt")
     {
         std::ifstream file(filename);
         if (!file)

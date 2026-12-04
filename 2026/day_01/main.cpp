@@ -20,7 +20,7 @@ protected:
 public:
     long long answer()
     {
-        std::vector<std::string> data = read_data("data.txt");
+        std::vector<std::string> data = read_data();
         std::map<int, int> freq;
 
         for (auto line : data)

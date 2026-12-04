@@ -6,7 +6,7 @@
 class Part1 : public BaseAnswer
 {
 public:
-    std::string program = read_data("data.txt")[0];
+    std::string program = read_data()[0];
     std::unordered_map<char, int> idx_map = {
         {'r', 0},
         {'o', 1},
